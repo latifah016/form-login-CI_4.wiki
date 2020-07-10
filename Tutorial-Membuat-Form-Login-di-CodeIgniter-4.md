@@ -5,4 +5,9 @@
 
 2. Extrak file hasil download tadi di **xampp/htdocs/** dan rename menjadi ci_4-login. <br>
 
-![](file:///D:/TWL/CI_4-Login/letak%20app.PNG)
+3. Buka xampp dan jalankan apache dan mysql. <br>
+
+4. Buka cmd, pastikan letak cmd di folder ci_4-login dan jalankan ci_4-login dengan mengetika code berikut dan enter,  `php spark serve` <br>
+
+5. 
+ 
