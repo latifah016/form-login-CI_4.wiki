@@ -54,7 +54,7 @@ use CodeIgniter\Model;
 
 class M_user extends Model
 {
-**#Membuat fungsi getdata dari tabel database user**
+#Membuat fungsi getdata dari tabel database user**
 	public function getData($email, $password)
 	{
 		return $this->db->table('user')
@@ -83,14 +83,14 @@ class Login extends BaseController
 	**# Controllers untuk menampilakan tampilan ketika login berhasil**
 	public function login_action()
     {
-**#mengecek email dan password yang dimasukan sesuai tidak dengan database**
+#mengecek email dan password yang dimasukan sesuai tidak dengan database**
       $muser = new M_user();
 
       $email = $this->request->getPost('email');
       $password = $this->request->getPost('password');
 
       $cek = $muser->getData($email, $password);
-**#Jika sesuai maka akan di arahkan ke usr_view.php**
+#Jika sesuai maka akan di arahkan ke usr_view.php**
       if (($cek['user_email'] == $email) && ($cek['user_pass'] == $password)) 
       {
         session()->set('user_email', $cek['user_email']);
@@ -99,14 +99,20 @@ class Login extends BaseController
         return redirect()->to(base_url('usr'));
       } else {
 
-**#Membuat metode Flashdata untuk menampilkan alert warning ketika login gagal**
+#Membuat metode Flashdata untuk menampilkan alert warning ketika login gagal**
         session()->setFlashdata('gagal','Username/ password salah');
         return redirect()->to(base_url('login'));
       }
     }
 
-**#untuk mengembalikan ke login awal ketika logout  **
+#untuk mengembalikan ke login awal ketika logout
 public function logout()
+
+
+
+
+
+
       {
           session()-> destroy();
           return redirect()->to(base_url('login'));
@@ -139,7 +145,7 @@ public function logout()
     <div class="container">
       <div class="row">
         <div class="col-md-4 mx-auto pt-5">
-          <form method="POST" action="<?= base_url('login/login_action'); ?>"> **#Membuat action ke tetika form di submit menampilkan login/login_action**
+          <form method="POST" action="<?= base_url('login/login_action'); ?>"> #Membuat action ke tetika form di submit menampilkan login/login_action
               <div class="form-group" align="center">
                 <label><h1>Form Login</h1></label>
               </div>
@@ -159,7 +165,7 @@ public function logout()
               <button type="submit" class="btn btn-primary">Submit</button>
           </form>
 
-          **#Menampilkan alert Warning ketika data yang di masukan salah**
+          #Menampilkan alert Warning ketika data yang di masukan salah
           <p>
             <?php if(!empty(session()->getFlashdata('gagal'))) { ?>
             <div class="alert alert-warning">
