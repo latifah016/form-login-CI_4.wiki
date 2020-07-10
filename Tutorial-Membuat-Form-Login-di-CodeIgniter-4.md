@@ -34,16 +34,23 @@
 ![](https://github.com/latifah016/form-login-CI_4/blob/master/controllers%20usr%20%7Btampilan%20login%20berhasil%7D.PNG)
 
 12. Buat view untuk membuat tampilan usr_view **(tampilan setelah login berhasil)** di **app/Views/usr_view.php** ketikan code seperti berikut: <br> <br>
-![](https://github.com/latifah016/form-login-CI_4)
+![](https://github.com/latifah016/form-login-CI_4/blob/master/views%20usr%20%7Btampilan%20login%20berhasil%7D.PNG)
 
 13. Tampilan runing Login: [login](https:localhost:8080/login/) <br><br>
 ![](https://github.com/latifah016/form-login-CI_4/blob/master/tampilan%20login%20awal.PNG)
 
-14.
+14. Tampilan runing **Login dengan User dan Password Salah **: [login Salah](https:localhost:8080/login/) <br><br>
+* ![](https://github.com/latifah016/form-login-CI_4/blob/master/login%20user%26pass%20salah.PNG) <br><br>
+* ![alert warning login](https://github.com/latifah016/form-login-CI_4/blob/master/alert%20login.PNG)
 
-15.
+15. Tampilan runing **Login dengan User dan Password Benar **: [login Berhasil](https:localhost:8080/login/) <br><br>
+* ![](https://github.com/latifah016/form-login-CI_4/blob/master/login%20benar.PNG) <br><br>
+* ![Login Berhasil dan membuka tampilan urs_view.php](https://github.com/latifah016/form-login-CI_4/blob/master/tapilan%20login%20berhasil.PNG) 
 
-16.    
+16. Tampilan runing **ketika menekan tombol logout** : [logout Berhasil](https:localhost:8080/login/) <br><br>
+* ![logout](https://github.com/latifah016/form-login-CI_4/blob/master/logout.png)  <br><br>
+* ![logout sukses](https://github.com/latifah016/form-login-CI_4/blob/master/tampilan%20login%20awal.PNG)
 
+_### 17. Selesai, See You Next Time.... _
 
  
