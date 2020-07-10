@@ -54,7 +54,7 @@ use CodeIgniter\Model;
 
 class M_user extends Model
 {
-#Membuat fungsi getdata dari tabel database user**
+#Membuat fungsi getdata dari tabel database user
 	public function getData($email, $password)
 	{
 		return $this->db->table('user')
@@ -80,17 +80,17 @@ class Login extends BaseController
 	{
 		return view('user_form');
 	}
-	**# Controllers untuk menampilakan tampilan ketika login berhasil**
+	# Controllers untuk menampilakan tampilan ketika login berhasil
 	public function login_action()
     {
-#mengecek email dan password yang dimasukan sesuai tidak dengan database**
+#mengecek email dan password yang dimasukan sesuai tidak dengan database
       $muser = new M_user();
 
       $email = $this->request->getPost('email');
       $password = $this->request->getPost('password');
 
       $cek = $muser->getData($email, $password);
-#Jika sesuai maka akan di arahkan ke usr_view.php**
+#Jika sesuai maka akan di arahkan ke usr_view.php
       if (($cek['user_email'] == $email) && ($cek['user_pass'] == $password)) 
       {
         session()->set('user_email', $cek['user_email']);
@@ -99,7 +99,7 @@ class Login extends BaseController
         return redirect()->to(base_url('usr'));
       } else {
 
-#Membuat metode Flashdata untuk menampilkan alert warning ketika login gagal**
+#Membuat metode Flashdata untuk menampilkan alert warning ketika login gagal
         session()->setFlashdata('gagal','Username/ password salah');
         return redirect()->to(base_url('login'));
       }
@@ -107,12 +107,6 @@ class Login extends BaseController
 
 #untuk mengembalikan ke login awal ketika logout
 public function logout()
-
-
-
-
-
-
       {
           session()-> destroy();
           return redirect()->to(base_url('login'));
